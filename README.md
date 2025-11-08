@@ -38,8 +38,8 @@ With over **4 years of experience** in **C++ backend development**, **CAD automa
 ---
 
 ### 🎓 Education
-- **M.E. in Mechanical Engineering** — *BITS Pilani, Hyderabad* (CGPA 9.70/10)  
-- **B.Tech in Mechanical Engineering** — *Dr. A.P.J. Abdul Kalam Technical University* (83.66%)
+- **M.E. in Mechanical Engineering** — *BITS Pilani, Hyderabad* 
+- **B.Tech in Mechanical Engineering** — *Dr. A.P.J. Abdul Kalam Technical University*
 
 ---
 
